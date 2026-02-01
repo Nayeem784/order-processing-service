@@ -1,4 +1,4 @@
-package com.logicoy.order.order_processing_service;
+package com.logicoy.order;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
